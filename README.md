@@ -13,5 +13,5 @@ Currently software development internship at Myanmar Information Technology.
 ---
 
 <div align="center">
-  <sub>⚡ Stay focused. Build scalable.</sub>
+  <sub>⚡ Stay focused, Build scalable.</sub>
 </div>
