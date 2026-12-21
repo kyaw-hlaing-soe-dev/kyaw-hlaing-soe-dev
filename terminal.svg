@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="490" viewBox="0 0 1040 490">
+<title>Kyaw Hlaing Soe • Full-stack developer</title>
+<style>
+@keyframes blink {0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.09)}}
+@keyframes glance {0%,26%,80%,100%{transform:translateX(0)}34%,72%{transform:translateX(5px)}}
+@keyframes pulse {0%,100%{opacity:.22}50%{opacity:1}}
+@keyframes cursor {50%{opacity:0}}
+@keyframes scan {from{transform:translateY(0)}to{transform:translateY(31px)}}
+@keyframes boot {from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.eyes{animation:blink 4.3s infinite}.face{animation:glance 7s ease-in-out infinite}
+.star{animation:pulse 3s ease-in-out infinite}.late{animation-delay:-1.4s}
+.cursor{animation:cursor 1.1s steps(1) infinite}.scan{animation:scan 4s linear infinite}
+.row{animation:boot .42s ease-out backwards}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1040" height="490" rx="20" fill="#0b111c"/>
+<path d="M0 52H1040" stroke="#253449"/>
+<g fill="#9eb3ca" font-family="Menlo,Consolas,monospace" font-size="17">
+<circle cx="29" cy="26" r="6" fill="#3774bd"/><circle cx="50" cy="26" r="6" fill="#519fea"/><circle cx="71" cy="26" r="6" fill="#76d8ff"/>
+<text x="520" y="32" text-anchor="middle">kyaw-hlaing-soe-dev@github ~</text>
+<text x="1006" y="32" text-anchor="end" fill="#8586a5">zsh</text>
+</g>
+
+<g transform="translate(25 76) scale(4)" shape-rendering="crispEdges">
+<path fill="#102039" d="M10 33H13V25H19V18H26V13H35V10H54V13H65V18H72V25H78V35H81V56H78V67H70V76H59V80H22V75H15V66H10Z"/>
+<path class="star late" stroke="#5797d9" fill="none" d="M4 82H94M7 37h5m-2-3v6M74 11h6m-3-3v6M80 37h4m-2-2v4M11 16h3m-2-2v4"/>
+<path fill="#08101b" d="M6 82V72H9V64H13V59H18V53H25V44H48V49H56V54H62V62H66V82Z"/>
+<path fill="#1b3456" d="M8 81V72H11V64H16V60H21V56H31V60H39V65H45V61H53V56H59V59H62V81Z"/>
+<path fill="#284e7b" d="M17 56V51H21V48H30V51H37V56H42V62H37V59H28V57Z"/>
+<path fill="#4789da" d="M8 79V70H10V64H13V60H17V58H22V60H18V62H15V66H12V72H10V79ZM19 55V51H22V49H27V51H23V53H21V55Z"/>
+<path fill="#101d32" d="M17 81V77H20V69H23V65H25V74H28V77H38V80H43V82ZM26 60H33V62H38V65H44V68H39V66H32V63H26Z"/>
+<path fill="#7ea8cc" d="M34 65H35V73H34ZM48 64H49V72H48Z"/>
+<path fill="#b56d52" d="M33 41H50V55H47V60H41V57H37V54H33Z"/>
+<path fill="#080e1a" d="M21 45V41H18V33H16V20H19V16H16V13H22V10H26V7H33V4H43V2H47V5H55V8H61V12H66V17H69V22H65V26H62V42H59V48H56V52H51V55H42V53H37V50H31V46Z"/>
+<path fill="#e39c70" d="M30 30H38V26H45V22H57V26H60V36H62V39H59V45H56V49H52V52H43V50H39V47H35V43H30Z"/>
+<path fill="#ffc790" d="M38 32H42V28H49V24H56V28H59V37H61V39H57V44H54V48H50V50H44V48H41V44H38Z"/>
+<path fill="#ce805e" d="M52 37H54V40H51V39H52ZM46 44H53V45H46Z"/>
+<path fill="#101624" d="M40 31H47V32H49V33H44V32H40ZM55 31H60V32H55ZM48 44H54V45H48Z"/>
+<g transform="translate(0 36)"><g class="eyes"><path fill="#101827" d="M42 -2H48V2H44V-1H42ZM55 -2H59V2H56V-1H55Z"/><path fill="#9de4ff" d="M45-2H46V-1H45ZM56-2H57V-1H56Z"/></g></g>
+<path fill="#101b30" d="M18 26V21H21V16H25V12H31V9H39V7H51V9H58V13H63V17H66V20H62V23H57V21H52V18H50V23H46V26H40V29H35V35H29V42H25V36H21V26Z"/>
+<path fill="#22395b" d="M19 23V19H23V16H29V12H35V10H44V8H50V10H56V13H60V15H50V13H45V16H39V14H32V17H27V21H23V23ZM37 25V22H42V19H46V22H43V25Z"/>
+<path fill="#4775ac" d="M21 17H24V14H29V11H35V9H40V11H36V13H30V16H25V18H21ZM52 11H56V13H52Z"/>
+<path fill="#050b14" d="M20 35V22H22V17H25V12H29V9H34V7H42V9H36V12H32V16H29V21H27V34Z"/>
+<path fill="#438ff5" d="M21 30V21H23V16H26V12H30V9H35V8H38V9H35V11H31V14H28V18H25V23H24V30Z"/>
+<path fill="#060e19" d="M18 31H21V28H31V30H35V34H37V43H34V46H30V48H21V45H18Z"/>
+<path fill="#305077" d="M20 33H22V30H30V32H33V43H30V45H22V43H20Z"/>
+<path fill="#101c31" d="M22 34H24V32H30V34H32V42H29V44H24V42H22Z"/>
+<path class="star" stroke="#45c6ff" stroke-width="1.5" fill="none" d="M29 34H25V36H24V40H25V42H29"/>
+<path fill="#070d17" d="M34 82V79H47L53 55H91L84 82Z"/>
+<path fill="#344c69" d="M49 79L54 56H90L84 79Z"/>
+<path fill="#1e314a" d="M51 79L56 57H89L83 79Z"/>
+<path fill="#7896b8" d="M35 79H85V81H35Z"/>
+<path stroke="#73d6ff" fill="none" stroke-width="1.4" d="M66 66l-3 2 3 2m7-4 3 2-3 2m-2-6-3 8"/>
+<path fill="#30537a" d="M21 86H77V87H21Z"/>
+</g>
+<g font-family="Menlo,Consolas,monospace" font-size="19">
+<text x="437" y="104" fill="#b9dcff">❯ <tspan fill="#e1edfc">whoami</tspan></text>
+<rect class="cursor" x="536" y="87" width="10" height="20" fill="#b9dcff"/>
+<text x="435" y="153" fill="#f4f9ff" font-size="35" font-weight="bold">Kyaw Hlaing Soe</text>
+<g class="row" style="animation-delay:0.0s"><text x="437" y="198" fill="#54baff">role</text><path d="M493.4 193H618" stroke="#456384" stroke-dasharray="1.6 5"/><text x="1005" y="198" text-anchor="end" fill="#b9dcff">Full-stack developer</text></g>
+<g class="row" style="animation-delay:0.11s"><text x="437" y="228" fill="#54baff">study</text><path d="M505.0 223H618" stroke="#456384" stroke-dasharray="1.6 5"/><text x="1005" y="228" text-anchor="end" fill="#b9dcff">CEIT · Kyaukse</text></g>
+<g class="row" style="animation-delay:0.22s"><text x="437" y="258" fill="#54baff">intern</text><path d="M516.6 253H618" stroke="#456384" stroke-dasharray="1.6 5"/><text x="1005" y="258" text-anchor="end" fill="#b9dcff">Myanmar Information Technology</text></g>
+<g class="row" style="animation-delay:0.33s"><text x="437" y="311" fill="#54baff">backend</text><path d="M528.2 306H618" stroke="#456384" stroke-dasharray="1.6 5"/><text x="1005" y="311" text-anchor="end" fill="#b9dcff">Java · Spring Boot · PostgreSQL</text></g>
+<g class="row" style="animation-delay:0.44s"><text x="437" y="341" fill="#54baff">frontend</text><path d="M539.8 336H618" stroke="#456384" stroke-dasharray="1.6 5"/><text x="1005" y="341" text-anchor="end" fill="#b9dcff">React · Angular · TypeScript</text></g>
+<g class="row" style="animation-delay:0.55s"><text x="437" y="371" fill="#54baff">tools</text><path d="M505.0 366H618" stroke="#456384" stroke-dasharray="1.6 5"/><text x="1005" y="371" text-anchor="end" fill="#b9dcff">Git · Docker · Linux</text></g>
+<g class="row" style="animation-delay:0.66s"><text x="437" y="424" fill="#54baff">projects</text><path d="M539.8 419H618" stroke="#456384" stroke-dasharray="1.6 5"/><text x="1005" y="424" text-anchor="end" fill="#b9dcff">CEIT Voting · CareAI</text></g>
+<g class="row" style="animation-delay:0.77s"><text x="437" y="454" fill="#54baff">community</text><path d="M551.4 449H618" stroke="#456384" stroke-dasharray="1.6 5"/><text x="1005" y="454" text-anchor="end" fill="#b9dcff">Develop Together · 100+ students</text></g>
+</g></svg>
