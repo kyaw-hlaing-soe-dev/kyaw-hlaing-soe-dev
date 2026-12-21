@@ -1,0 +1,29 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-labelledby="title">
+  <title id="title">Kyaw Hlaing Soe · Full-stack developer</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0c1423"/><stop offset="1" stop-color="#102d39"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#54ead9" stop-opacity=".52"/><stop offset="1" stop-color="#156487" stop-opacity=".8"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#91eadd" opacity=".2"/></pattern>
+    <path id="layer" d="M-108 -4 L-7 -51 Q0 -54 7 -51 L108 -4 Q116 0 108 4 L7 51 Q0 54 -7 51 L-108 4 Q-116 0 -108 -4Z"/>
+    <style>
+      @keyframes lift { 50% { transform: translateY(-9px) } }
+      .top { animation: lift 5s ease-in-out infinite }
+      .middle { animation: lift 5s ease-in-out .45s infinite }
+      @media (prefers-reduced-motion: reduce) { .top,.middle {animation:none} }
+    </style>
+  </defs>
+  <rect width="1000" height="230" rx="18" fill="url(#bg)"/>
+  <rect x="610" width="390" height="230" rx="18" fill="url(#dots)"/>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+    <text x="52" y="113" font-size="62" letter-spacing="-2" font-weight="700" fill="#f6fafc">Kyaw Hlaing Soe</text>
+    <text x="55" y="162" font-size="26" letter-spacing="1" fill="#82ecdb">Full-stack developer</text>
+  </g>
+  <g transform="translate(810 119)" stroke-width="2">
+    <use xlink:href="#layer" y="38" fill="#123b56" stroke="#4894af"/>
+    <g class="middle"><use xlink:href="#layer" fill="#16546a" stroke="#5fd4da"/></g>
+    <g class="top">
+      <use xlink:href="#layer" y="-38" fill="url(#glass)" stroke="#88f9e5"/>
+      <path d="M-17 -49L-39 -38L-17 -27 M17 -49L39 -38L17 -27 M7 -53L-7 -23" stroke="#edfffc" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
